@@ -21,8 +21,6 @@ with col2:
 # --- VIDEO TUTORIAL DE INICIO ---
 # Usamos un "expander" para que el usuario pueda cerrarlo una vez que ya aprendió a usarlo
 with st.expander("🎥 ¿Cómo cargar un reporte? Mirá este breve video", expanded=True):
-    st.write("En este video te mostramos lo fácil que es registrar una deficiencia en el mapa.")
-st.expander("🎥 ¿Cómo cargar un reporte? Mirá este breve video", expanded=True):
     st.video("tutorial.mp4")
 
 # --- FORMULARIO DE CARGA (Para el vecino) ---
